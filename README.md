@@ -28,7 +28,7 @@ Compares LSTM, ARIMA and Prophet forecasts across several markets, with technica
 indicators and interactive charts (Streamlit, TensorFlow, Plotly, Docker).
 Exploratory project, not financial advice.
 
-### Master's thesis: Cross-lingual Text-to-SQL evaluation
+### [Master's thesis: Cross-lingual Text-to-SQL evaluation](https://github.com/ninaddhatrak/cross_lingual_nl2sql)
 Found that a standard metric for multilingual Text-to-SQL was wrong in about 23% of
 the queries it marked correct. Proposed the C-LSC metric and validated it against expert
 annotation (Cohen's kappa 0.92). Benchmarked 10 LLMs on 2,500 queries and fine-tuned an
