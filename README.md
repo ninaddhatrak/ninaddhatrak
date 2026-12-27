@@ -29,24 +29,18 @@ indicators and interactive charts (Streamlit, TensorFlow, Plotly, Docker).
 Exploratory project, not financial advice.
 
 ### [Master's thesis: Cross-lingual Text-to-SQL evaluation](https://github.com/ninaddhatrak/cross_lingual_nl2sql)
-Found that a standard metric for multilingual Text-to-SQL was wrong in about 23% of
-the queries it marked correct. Proposed the C-LSC metric and validated it against expert
-annotation (Cohen's kappa 0.92). Benchmarked 10 LLMs on 2,500 queries and fine-tuned an
-8B model with LoRA. *(Add a link here if the code or paper is public.)*
+Found that a standard metric for multilingual Text-to-SQL was wrong in about 23% of the queries it marked correct. Proposed the C-LSC metric and validated it against expert annotation (Cohen's kappa 0.92). Benchmarked 10 LLMs on 2,500 queries and fine-tuned an 8B model with LoRA.
 
 ### Work experience
-Working student, AI and automation at osapiens (2025 to 2026): built LLM extraction,
-validation and agent workflows with human review and audit trails. Code is private.
+Working student, AI and automation at osapiens (2025 to 2026): built LLM extraction, validation and agent workflows with human review and audit trails. Code is private.
 
 ---
 
 ## Skills
 
-**Strongest:** Python, SQL, LLM applications, RAG (LangChain, FAISS), model evaluation,
-prompt engineering, Docker, Git, FastAPI
+**Strongest:** Python, SQL, LLM applications, RAG (LangChain, FAISS), model evaluation, prompt engineering, Docker, Git, FastAPI
 
-**Working knowledge:** LangGraph, LangSmith, PyTorch, scikit-learn, XGBoost, Hugging Face,
-LoRA fine-tuning, vLLM, MLflow, GitHub Actions, PostgreSQL, Pydantic, TypeScript and React,
+**Working knowledge:** LangGraph, LangSmith, PyTorch, scikit-learn, XGBoost, Hugging Face, LoRA fine-tuning, vLLM, MLflow, GitHub Actions, PostgreSQL, Pydantic, TypeScript and React,
 Power BI, time-series forecasting
 
 **Familiar:** TensorFlow, R, SHAP, AWS and Azure (basic), web scraping
